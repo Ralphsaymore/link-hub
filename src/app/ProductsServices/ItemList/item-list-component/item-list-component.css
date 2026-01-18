@@ -1,0 +1,19 @@
+.explore-card {
+  margin: 16px;
+}
+
+.explore-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+}
+
+.item-card {
+  width: 280px;
+}
+
+.price {
+  font-weight: bold;
+  color: #3f51b5;
+}
+

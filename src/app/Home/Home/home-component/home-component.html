@@ -1,0 +1,37 @@
+<app-nav-bar-component />
+<mat-sidenav-container class="layout">
+    <mat-sidenav mode="side" opened class="sidebar">
+        <mat-toolbar color="">Ralph Makuyana</mat-toolbar>
+        <nav>
+            <button mat-button routerLink="/home/dashboard">
+                <mat-icon>dashboard</mat-icon>
+                Dashboard
+            </button>
+            <button mat-button routerLink="/home/admin">
+                <mat-icon>shopping_cart</mat-icon>
+                 Admin Section
+            </button>
+            <button mat-button routerLink="/home/service-provision">
+                <mat-icon>build</mat-icon>
+                Traders Section
+            </button>
+            <button mat-button routerLink="/home/product-orders">
+                <mat-icon>inventory</mat-icon>
+                Users Section
+            </button>
+
+            <button mat-button routerLink="/home/service-bookings">
+                <mat-icon>assignment</mat-icon>
+                My Service Bookings
+            </button>
+        </nav>
+    </mat-sidenav>
+
+    <mat-sidenav-content class="content">
+    <!-- //Content here -->
+     
+   <router-outlet />
+   <p></p>
+     
+    </mat-sidenav-content>
+</mat-sidenav-container>

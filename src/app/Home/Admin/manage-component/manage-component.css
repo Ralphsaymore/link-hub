@@ -1,0 +1,58 @@
+.dashboard-container {
+  height: 100vh;
+}
+
+.dashboard-sidenav {
+  width: 220px;
+}
+
+.dashboard-content {
+  padding: 16px;
+}
+
+.spacer {
+  flex: 1 1 auto;
+}
+
+.welcome-card {
+  margin-bottom: 16px;
+  text-align: center;
+}
+
+.welcome-image {
+  max-width: 100%;
+  height: auto;
+  border-radius: 8px;
+}
+
+.explore-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 16px;
+  padding: 16px;
+}
+
+.item-card {
+  width: 280px;
+}
+
+.price {
+  font-weight: bold;
+  color: #3f51b5;
+}
+
+.dashboard-toolbar a {
+ font-family: 'Poppins', sans-serif;   
+  font-size: 18px;                      
+  font-weight: 600;                     
+  color: rgb(17, 155, 235);             
+  text-decoration: none;
+  margin: 0 8px;
+  display: flex;
+  align-items: center;
+  gap: 4px;  
+}
+
+.spacer {
+  flex: 1 1 auto;
+}

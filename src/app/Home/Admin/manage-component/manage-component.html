@@ -1,0 +1,35 @@
+<mat-sidenav-container class="dashboard-container">
+  <!-- Sidebar -->
+
+  <!-- Main Content -->
+  <mat-sidenav-content>
+
+<div class="dashboard-content">
+<mat-toolbar color="primary" class="dashboard-toolbar">
+  <span>Admin Panel</span>
+  <span class="spacer"></span>
+
+  <a mat-button routerLink="traders-form">
+    <mat-icon>store</mat-icon>
+    Manage Catalog
+  </a>
+  <a mat-button routerLink="/users">
+    <mat-icon>people</mat-icon>
+    Users
+  </a>
+ 
+  <a mat-button routerLink="manage-items">
+    <mat-icon>shopping_cart</mat-icon>
+    Manage Items
+  </a>
+  <a mat-button routerLink="/services">
+    <mat-icon>build</mat-icon>
+    Services
+  </a>
+</mat-toolbar>
+     <hr>
+      <router-outlet />
+
+    </div>
+  </mat-sidenav-content>
+</mat-sidenav-container>

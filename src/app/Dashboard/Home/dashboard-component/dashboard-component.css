@@ -1,0 +1,29 @@
+.display-card {
+  max-width: 400px;
+}
+
+.display-header-image {
+  background-size: cover;
+}
+
+.dashboard-cards {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 16px;
+  padding: 16px;
+}
+mat-card-subtitle {
+  font-size: 0.95rem;
+  font-weight: 500;
+  color: #d25203;        /* subtle gray */
+  margin-top: 4px;
+  letter-spacing: 0.5px;
+}
+
+mat-card-image {
+  width: 100%;          /* always span full card width */
+  height: 200px;        /* fixed height for consistency */
+  object-fit: cover;    /* crop/scale image nicely */
+  border-radius: 4px;   /* optional rounded corners */
+}
+

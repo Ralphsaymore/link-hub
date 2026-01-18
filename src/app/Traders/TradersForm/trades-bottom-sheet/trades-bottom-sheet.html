@@ -1,0 +1,67 @@
+<form class="trader-form" #traderForm="ngForm" (ngSubmit)="onSubmit(traderForm)">
+  <mat-card>
+    <mat-card-title>Add a catalog for your trading </mat-card-title>
+    <mat-card-content>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Enter Catalog Title</mat-label>
+        <input matInput [(ngModel)]="tradeTitle" name="tradeTitle" placeholder="Enter Trade Title - how clients will refer you to as "/>
+      </mat-form-field>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Catalog Description </mat-label>
+        <textarea matInput rows="3" name="tradeDescription" [(ngModel)]="tradeDescription" placeholder="Enter Trade Description "></textarea>
+      </mat-form-field>
+
+      <!-- Main Category -->
+      <label>Main Category</label><br />
+      <select name="mainCategory" title="Main Category" placeholder="Enter Trade Main-Category "
+      [(ngModel)]="mainCategory" (change)="onMainCategoryChange()" appearance="outline" class="full-width"> 
+        <option value="">-- Select Main Category --</option>
+        <option value="products">Products & Goods</option>
+        <option value="services">Services</option>
+        <option value="events">Event & Hospitality</option>
+        <option value="technology">Technology</option>
+        <option value="construction">Construction & Facilities</option>
+        <option value="other">Other</option>
+      </select>
+
+      <br /><br />
+
+      <!-- Other Main Category Input -->
+      <div *ngIf="isOtherSelected" appearance="outline" class="full-width">
+        <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Specify your trading category</mat-label>
+        <textarea matInput rows="2" [(ngModel)]="otherMainCategory" name="otherMainCategory" placeholder="Enter Trade Sub-Category "></textarea>
+      </mat-form-field>
+      </div>
+
+      <br />
+
+      <!-- Sub Category -->
+      <label>Sub-Category</label><br />
+      <select name="subCategory" title="Sub Category Selection" placeholder="Select Trade Sub-Category "
+      [(ngModel)]="subCategory" [disabled]="!mainCategory || isOtherSelected" appearance="outline" class="full-width">
+        <option value="">-- Select Sub-Category --</option>
+        <option *ngFor="let sub of subCategories" [value]="sub">
+          {{ sub }}
+        </option>
+      </select>
+
+      <mat-form-field appearance="outline" class="full-width">
+        <mat-label>Image URL</mat-label>
+        <input matInput type="url" [(ngModel)]="imageUrl" name="imageUrl" placeholder="Enter Trade Banner "/>
+      </mat-form-field>
+
+    </mat-card-content>
+
+    <mat-card-actions>
+      <button mat-raised-button color="primary" type="submit" matButton="tonal">Save Trade</button>
+    </mat-card-actions>
+  </mat-card>
+  <div *ngIf="successMessage" class="feedback">
+  {{ successMessage }}
+</div>
+
+</form>
+

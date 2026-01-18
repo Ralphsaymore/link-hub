@@ -1,0 +1,33 @@
+<div class="container position-relative">
+  <h3>
+    Manage your catalog 
+  </h3>
+  <div class="todo-list-container mat-elevation-z3 p-3">
+  <div *ngFor="let trade of trades$ | async" class="todo-item-container mat-elevation-z2 p-2 d-flex gap-2">
+    <div>
+      <p class="mb-1 fw-bold">{{ trade.title }}</p>
+      <small>
+        {{ trade.description }}
+        <span class="badge rounded-pill">{{ trade.mainCategory }}</span>
+      </small>
+    </div>
+    <button mat-icon-button class="ms-auto text-success" (click)="goToDetail(trade.id)">
+      <mat-icon>highlight_off</mat-icon>
+    </button>
+  </div>
+</div>
+
+
+  <button mat-fab class="add-todo-button" (click)="addTrade()">
+    <mat-icon>add</mat-icon>
+  </button>
+</div>
+<mat-paginator
+    (page)="handlePageEvent($event)"
+    [length]="length"
+    [pageSize]="pageSize"
+    [showFirstLastButtons]="showFirstLastButtons"
+    [pageSizeOptions]="pageSizeOptions"
+    [pageIndex]="pageIndex"
+    aria-label="Select page">
+</mat-paginator>

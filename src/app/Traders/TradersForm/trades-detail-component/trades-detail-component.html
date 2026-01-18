@@ -1,0 +1,6 @@
+<mat-card *ngIf="trade$ | async as trade">
+  <mat-card-title>{{ trade.title }}</mat-card-title>
+  <mat-card-content>
+    <p>{{ trade.description }}</p>
+  </mat-card-content>
+</mat-card>

@@ -1,0 +1,101 @@
+/* General form styling */
+.trader-form {
+  max-width: 600px;
+  margin: 20px auto;
+}
+
+mat-card {
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  padding: 16px;
+}
+
+mat-card-title {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1976d2; /* Material blue accent */
+  margin-bottom: 12px;
+}
+
+/* Form fields */
+mat-form-field.full-width {
+  width: 100%;
+  margin-bottom: 16px;
+}
+
+mat-form-field.mat-form-field {
+  background: #fafafa;
+  border-radius: 6px;
+}
+
+mat-form-field.mat-form-field .mat-label {
+  font-weight: 500;
+  color: #444;
+}
+
+mat-form-field.mat-form-field input,
+mat-form-field.mat-form-field textarea {
+  font-size: 14px;
+  padding: 6px;
+}
+
+/* Disabled field styling */
+mat-form-field input[disabled] {
+  background: #f0f0f0;
+  color: #888;
+  border-radius: 4px;
+}
+
+/* Native select dropdowns */
+select.full-width {
+  width: 100%;
+  padding: 10px 12px;
+  margin-top: 6px;
+  margin-bottom: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  font-size: 14px;
+  background-color: #fff;
+  transition: border-color 0.2s ease-in-out;
+}
+
+select.full-width:focus {
+  border-color: #1976d2;
+  outline: none;
+  box-shadow: 0 0 4px rgba(25, 118, 210, 0.4);
+}
+
+/* Labels */
+label {
+  font-weight: 600;
+  color: #333;
+  margin-bottom: 4px;
+  display: inline-block;
+}
+
+/* Button styling */
+mat-card-actions {
+  display: flex;
+  justify-content: flex-end;
+  margin-top: 12px;
+}
+
+button[mat-raised-button] {
+  font-weight: 600;
+  padding: 8px 20px;
+  border-radius: 6px;
+  transition: transform 0.2s ease-in-out;
+}
+
+button[mat-raised-button]:hover {
+  transform: translateY(-2px);
+}
+.success-snackbar {
+  background-color: #4caf50; /* green */
+  color: #fff;
+}
+
+.error-snackbar {
+  background-color: #f44336; /* red */
+  color: #fff;
+}

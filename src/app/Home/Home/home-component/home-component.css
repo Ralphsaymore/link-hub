@@ -1,0 +1,45 @@
+
+.layout {
+  height: 100vh;
+}
+
+.sidebar {
+  width: 220px;
+  padding: 1rem;
+  background: #f5f5f5;
+  font-family: 'Poppins', sans-serif;   
+  font-size: 18px;                      
+  font-weight: 600;   
+}
+
+.content {
+  padding: 2rem;
+}
+
+.button-grid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 2rem;
+}
+
+.variant-group {
+  display: flex;
+  flex-direction: column;
+  gap: 0.5rem;
+  
+}
+
+.dashboard-wrapper {
+  display: flex;
+  flex-direction: row;
+}
+.sidebar {
+  width: 250px;
+   font-family: 'Poppins', sans-serif;   
+  font-size: 18px;                      
+  font-weight: 600;   
+}
+.main-content {
+  flex: 1;
+  padding: 16px;
+}
